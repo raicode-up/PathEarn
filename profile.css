@@ -1,0 +1,513 @@
+.profil {
+  width: 100%;
+  position: relative;
+  background: var(--gradient-1);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--padding-0) var(--padding-0) 40px !important;
+  box-sizing: border-box;
+  line-height: normal;
+  letter-spacing: normal;
+}
+
+.profile-page .menu-item-parent {
+  width: 100% !important;
+  max-width: 100% !important;
+  align-self: stretch !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
+  padding: 0 40px !important;
+  height: 80px !important;    
+  box-sizing: border-box !important;
+  margin: 0 !important; 
+  box-shadow: var(--shadow-drop) !important;
+  background-color: var(--Card-Putih) !important;
+  top: 0 !important;
+  z-index: 99 !important;
+  position: sticky !important;
+}
+
+.profile-page .menu-item {
+  cursor: pointer !important;
+  border: 0 !important;
+  padding: 0 8px 0 0 !important;
+  background-color: transparent !important;
+  height: 40px !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  box-sizing: border-box !important;
+}
+
+.profile-page .menu-item2 {
+  border-radius: 4px !important;
+  background: var(--gradasi-ungu) !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 8px !important;
+}
+
+.profile-page .icon {
+  height: 24px !important;
+  width: 24px !important;
+  position: relative !important;
+}
+
+.profile-page .vector-icon {
+  position: absolute !important;
+  height: 68.75% !important;
+  width: 68.75% !important;
+  top: 15.83% !important;
+  right: 15.42% !important;
+  bottom: 14.42% !important;
+  left: 15.83% !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  max-height: 100% !important;
+}
+
+.profile-page .pathearn {
+  height: 40px !important;
+  flex: 1 !important;
+  display: flex !important;
+  align-items: center !important; 
+  justify-content: flex-start !important;
+  min-width: 146px !important;
+  max-width: 868px !important;
+  color: var(--color-gray-100) !important;
+  margin: 0 0 0 16px !important;
+}
+
+.profile-page .pathearn2 {
+  margin: -6px !important;
+  position: relative !important;
+  font-size: 40px !important; 
+  font-weight: 700 !important;
+  font-family: 'Host Grotesk', sans-serif !important;
+  line-height: 1 !important;
+  display: flex !important;
+  align-items: center !important; 
+}
+.profile-page .frame-parent {
+  flex: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  border-radius: 10px !important;
+  background: var(--Foundation-Violet-Normal) !important; 
+  padding: 5px 0 !important;
+  gap: 8px !important;
+  min-width: 49px !important;
+  max-width: 277px !important;
+  text-align: center !important;
+  font-size: 10px !important;
+  font-family: var(--font-poppins) !important;
+}
+
+.profile-page .frame {
+  flex: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  border-radius: 50px !important;
+  background-color: var(--color-gold) !important;
+  padding: 3.5px 0 1.5px !important;
+  max-width: 215px !important;
+}
+
+.profile-page .b {
+  flex: 1 !important;
+  position: relative !important;
+  line-height: 120% !important;
+  background: var(--Foundation-Violet-Normal) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.profile-page .merged-asset-1-icon {
+  height: 24px !important;
+  width: 24px !important;
+  position: relative !important;
+  cursor: pointer !important;
+  border: 0 !important;
+  background-color: transparent !important;
+}
+
+.profile-page .profile-click-area .frame-child {
+  width: 63px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+}
+
+.profile-parent {
+  width: 100%;
+  max-width: 1240px !important;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start !important;
+  padding: 60px 20px 40px 20px !important;
+  box-sizing: border-box;
+  position: relative;
+  gap: 10px !important;
+  text-align: left;
+  font-size: var(--fs-48);
+  font-family: var(--font-poppins);
+}
+
+.profile {
+  margin: 0;
+  width: 100%;
+  position: relative;
+  line-height: 120%;
+  font-family: inherit;
+  background: var(--gradasi-ungu);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  text-shadow: var(--text-shadow-1);
+  font-size: inherit;
+  font-weight: 800;
+  z-index: 2;
+}
+
+.manage-yout-account {
+  margin: 0;
+  width: 100%;
+  position: relative;
+  line-height: 120%;
+  font-family: inherit;
+  background: var(--gradasi-ungu);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  text-shadow: var(--text-shadow-1);
+  font-size: var(--fs-24);
+  font-weight: 500;
+  z-index: 3;
+}
+
+.profile-content-row {
+  width: 100% !important;
+  align-items: flex-start !important;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  padding: 30px 0 0 0 !important;
+  gap: 40px !important;
+  max-width: 100% !important;
+  z-index: 4;
+  text-align: center;
+  font-size: var(--fs-24);
+  color: var(--Card-Putih);
+  font-family: var(--font-poppins);
+}
+
+.frame12 {
+  width: 350px !important;
+  height: auto !important;
+  flex: none !important;
+  border-radius: var(--br-20);
+  background-color: var(--Card-Putih) !important;
+  box-shadow: var(--shadow-drop-2) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  padding: 40px 24px !important;
+  box-sizing: border-box !important;
+}
+
+.frame-child4 {
+  width: 130px !important;
+  height: 130px !important;
+  position: relative;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin-bottom: 20px !important;
+}
+
+.user-parent {
+  width: 100% !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center !important;
+  gap: var(--gap-8);
+  max-width: 100% !important;
+  margin-bottom: 25px !important;
+}
+
+.user-name {
+  margin: 0;
+  position: relative;
+  font-size: inherit;
+  line-height: 120%;
+  font-weight: 700 !important;
+  font-family: inherit;
+  background: var(--Foundation-Violet-Normal);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.s1-manajemen {
+  position: relative;
+  font-size: var(--fs-16);
+  line-height: 120%;
+  background: var(--Foundation-Violet-Normal);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.edit-profile-wrapper {
+  cursor: pointer;
+  border: 0;
+  padding: 10px 24px !important;
+  background: var(--gradasi-ungu) !important;
+  border-radius: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5px;
+}
+
+.edit-profile {
+  position: relative;
+  font-size: var(--fs-14) !important;
+  line-height: 120%;
+  font-weight: 600 !important;
+  font-family: var(--font-poppins);
+  color: var(--Card-Putih);
+  text-align: left;
+}
+
+.frame-inner2 {
+  width: 100% !important;
+  border-radius: var(--br-20);
+  background: var(--gradasi-ungu);
+  padding: 20px !important;
+  box-sizing: border-box;
+  max-width: 100% !important;
+  text-align: left;
+  font-size: var(--fs-14);
+}
+
+.bio-parent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px !important;
+}
+
+.bio {
+  position: relative;
+  line-height: 120%;
+  align-self: stretch;
+  font-size: 16px !important;
+}
+
+.lorem-ipsum-dolor {
+  width: 100%;
+  font-size: var(--fs-12);
+  text-align: justify;
+  display: flex;
+  align-items: center;
+  line-height: 140% !important;
+}
+
+.profile-right-panel {
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 24px !important;
+  min-width: 310px;
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--fs-16);
+  font-family: var(--font-poppins);
+}
+
+.frame13 {
+  width: fit-content !important; 
+  align-self: flex-start !important; 
+  border-radius: var(--br-50);
+  background-color: var(--Card-Putih) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  padding: 8px 24px !important;
+  gap: 35px !important;
+  position: relative !important;
+  height: auto !important;
+  box-shadow: var(--shadow-drop-2) !important;
+}
+
+.pers, .perusahaan, .sertifikat {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  margin: 0 !important;
+  display: inline-block !important;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--Foundation-Violet-Normal);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 15px !important;
+}
+
+.frame14 {
+  position: relative !important;
+  width: auto !important;
+  height: auto !important;
+  border-radius: var(--br-40) !important;
+  background-color: #e2e8f0 !important; 
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 8px 20px !important; 
+  box-sizing: border-box;
+}
+
+.frame14 .personal-info {
+  background: var(--Foundation-Violet-Normal) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  font-weight: 700 !important;
+  font-size: 15px !important;
+}
+
+.profile-right-panel-inner {
+  align-self: stretch;
+  box-shadow: var(--shadow-drop-2);
+  border-radius: var(--br-20);
+  background-color: var(--Card-Putih);
+  display: flex;
+  flex-direction: column;
+  padding: 40px !important;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.personal-information-parent {
+  align-self: stretch;
+  height: auto !important;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 24px 20px !important;
+  max-width: 100%;
+}
+
+.personal-information {
+  grid-column: span 2 !important;
+  position: relative !important;
+  font-size: var(--fs-18);
+  line-height: 120%;
+  display: flex;
+  background: var(--Foundation-Violet-Normal);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  align-items: center;
+  height: auto !important;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.first-name-parent, 
+.last-name-parent {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+
+.email-parent, 
+.adress-parent {
+  grid-column: span 2 !important;
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+
+.first-name {
+  line-height: 120%;
+  background: var(--Foundation-Violet-Normal);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+
+.rectangle-input, 
+.frame-child6 {
+  border: 1px solid #e0e0e0 !important;
+  outline: 0;
+  width: 100% !important;
+  background-color: #f5f5f5 !important;
+  height: 45px !important;
+  border-radius: var(--br-20);
+  box-sizing: border-box !important;
+  padding: 0 20px !important;
+  font-family: var(--font-poppins);
+  font-size: 14px;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+.rectangle-input:focus, 
+.frame-child6:focus {
+  border-color: #ba68c8 !important;
+  background-color: #ffffff !important;
+}
+
+/* MATIKAN BALOK SAMPAH FIGMA */
+.frame-child8 {
+  display: none !important;
+}
+
+/* RESPONSIF MOBILE/TABLET */
+@media screen and (max-width: 1050px) {
+  .profile-content-row {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 30px !important;
+  }
+  .frame12 {
+    width: 100% !important;
+  }
+  .profile-right-panel {
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .personal-information-parent {
+    grid-template-columns: 1fr !important;
+  }
+  .first-name-parent, .last-name-parent {
+    grid-column: span 1 !important;
+  }
+  .profile-page .menu-item-parent {
+    padding: 0 20px !important;
+  }
+  .frame13 {
+    gap: 15px !important;
+    overflow-x: auto !important;
+    white-space: nowrap !important;
+    padding: 8px 16px !important;
+  }
+}

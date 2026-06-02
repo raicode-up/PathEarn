@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  --Card-Putih: #fff;
+  --color-black: #000;
+  --color-darkgray: #979797;
+  --color-darkorchid: #8f05bc;
+  --color-darkslateblue: #553158;
+  --color-gainsboro: #d9d9d9;
+  --color-gold: #fae653;
+  --color-goldenrod: #bca705;
+  --color-gray-100: #1f2937;
+  --color-gray-200: rgba(0, 0, 0, 0.6);
+  --color-lavenderblush: #eee5ef;
+  --color-steelblue: #899cc9;
+  --Foundation-Violet-Dark-active: #3f2542;
+  --Foundation-Violet-Normal-active: #714276;
+  --System-Neutral-Background-Background-1: #fff;
+  --System-Neutral-Divider: #d3e0fe;
+  --System-Neutral-On-Surface-On-Surface-1: #2e3139;
+  --System-Neutral-On-Surface-On-Surface-2: #425583;
+  --System-Primary-On-Primary-On-Primary: #fff;
+  --System-Primary-Primary-Overlay-Primary-Overlay-3: rgba(117, 115, 255, 0.64);
+  --System-Primary-Primary-Primary-1: #4045ef;
+
+  --gap-1: 1px;
+  --gap-3: 3px;
+  --gap-4: 4px;
+  --gap-6: 6px;
+  --gap-8: 8px;
+  --gap-10: 10px;
+  --gap-11: 11px;
+  --gap-12: 12px;
+  --gap-14: 14px;
+  --gap-16: 16px;
+  --gap-18: 18px;
+  --gap-19: 19px;
+  --gap-20: 20px;
+  --gap-48: 48px;
+
+  --padding-0: 0px;
+  --padding-01: 0;
+  --padding-1: 1px;
+  --padding-2: 2px;
+  --padding-3: 3px;
+  --padding-5: 5px;
+  --padding-8: 8px;
+  --padding-10: 10px;
+  --padding-12: 12px;
+  --padding-13: 13px;
+  --padding-15: 15px;
+  --padding-16: 16px;
+  --padding-18: 18px;
+  --padding-19: 19px;
+  --padding-20: 20px;
+  --padding-22: 22px;
+  --padding-30: 30px;
+  --padding-36: 36px;
+  --padding-1_9: 1.9px;
+
+  --br-0: 0px;
+  --br-4: 4px;
+  --br-8: 8px;
+  --br-10: 10px;
+  --br-20: 20px;
+  --br-24: 24px;
+  --br-40: 40px;
+  --br-50: 50px;
+  --br-501: 50%;
+
+  --font-host-grotesk: 'Host Grotesk', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
+
+  --fs-10: 10px;
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-19: 19px;
+  --fs-24: 24px;
+  --fs-26: 26px;
+  --fs-29: 29px;
+  --fs-32: 32px;
+  --fs-36: 36px;
+  --fs-38: 38px;
+  --fs-48: 48px;
+
+  --shadow-drop: 0px 3px 24.5px 4px rgba(0, 0, 0, 0.25);
+  --shadow-drop-1: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  --shadow-drop-2: 0px 10px 30px 13px rgba(0, 0, 0, 0.25);
+  --text-shadow-1: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+  --Foundation-Violet-Normal: linear-gradient(90deg, #d084d8, #8d5293 53.85%);
+  --gradasi-ungu: linear-gradient(90deg, #d084d8, #8d5293 58.65%);
+  --gradient-1: linear-gradient(180deg, var(--Card-Putih) 19.71%, #ba68c8);
+  --gradient-2: linear-gradient(270deg, var(--color-gold), #fbb502 70.19%);
+  --System-Primary-Primary-Linier-Primary-Linier-2: linear-gradient(
+    180deg,
+    var(--Card-Putih),
+    rgba(255, 255, 255, 0.48)
+  );
+
+  --height-1: 1px;
+  --height-10: 10px;
+  --height-11: 11px;
+  --height-12: 12px;
+  --height-15: 15px;
+  --height-16: 16px;
+  --height-18: 18px;
+  --height-24: 24px;
+  --height-36: 36px;
+  --height-40: 40px;
+  --height-48: 48px;
+  --height-12_9: 12.9px;
+  --width-6: 6px;
+  --width-12: 12px;
+  --width-16: 16px;
+  --width-17: 17px;
+  --width-24: 24px;
+  --width-63: 63px;
+
+  --lh-23: 23px;
+  --ls--0_01: -0.01;
+
+  --left-0: 0px;
+  --left-16: 16px;
+  --left-30: 30px;
+  --top-0: 0px;
+  --System-Desktop-Layer-Blur-2: blur(200px);
+}

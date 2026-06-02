@@ -1,0 +1,38 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  line-height: normal;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img, picture, video, svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.landing-page, 
+.landing-page2 {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+
+:root {
+  --Foundation-Violet-Dark: #6a3e6e;
+  --Foundation-Violet-Light: #f4eef4;
+  --Foundation-Violet-Normal-active: #714276;
+
+  --Foundation-Violet-Normal: linear-gradient(90deg, #d084d8, #8d5293 53.85%);
+}
